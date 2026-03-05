@@ -1,0 +1,132 @@
+:root {
+    --nsuk-green: #0c6b3d;
+    --nsuk-gold: #FFD700;
+    --light-bg: #f4f7f6;
+    --bot-msg: #e6f3ec;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, var(--nsuk-green), #2ecc71);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.chat-wrapper {
+    width: 95%;
+    max-width: 500px;
+    height: 85vh;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+/* Header */
+.chat-header {
+    background: var(--nsuk-green);
+    color: white;
+    padding: 20px;
+    border-bottom: 4px solid var(--nsuk-gold);
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-area img {
+    width: 50px;
+    height: 50px;
+    background: white;
+    border-radius: 50%;
+    padding: 2px;
+}
+
+.header-text h2 { font-size: 1.1rem; }
+.header-text p { font-size: 0.75rem; opacity: 0.8; }
+
+/* Chat Box */
+.chat-box {
+    flex: 1;
+    padding: 20px;
+    overflow-y: auto;
+    background: var(--light-bg);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.user, .bot {
+    max-width: 80%;
+    padding: 12px 16px;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    border-radius: 15px;
+    position: relative;
+}
+
+.user {
+    background: var(--nsuk-green);
+    color: white;
+    align-self: flex-end;
+    border-bottom-right-radius: 2px;
+}
+
+.bot {
+    background: white;
+    color: #333;
+    align-self: flex-start;
+    border-bottom-left-radius: 2px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.welcome {
+    background: #fff8dc;
+    border-left: 5px solid var(--nsuk-gold);
+}
+
+/* Input Area */
+.input-area {
+    padding: 15px;
+    display: flex;
+    gap: 10px;
+    background: white;
+    border-top: 1px solid #eee;
+}
+
+input {
+    flex: 1;
+    padding: 12px 20px;
+    border-radius: 30px;
+    border: 1px solid #ddd;
+    outline: none;
+}
+
+button {
+    background: var(--nsuk-green);
+    color: white;
+    border: none;
+    padding: 0 20px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+button:hover { background: #084d2c; }
+
+/* Custom Scrollbar */
+.chat-box::-webkit-scrollbar { width: 5px; }
+.chat-box::-webkit-scrollbar-thumb { background: #ccc; border-radius: 10px; }
